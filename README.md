@@ -1,5 +1,5 @@
 # 💫 About Me:
-Computer Science & Engineering Student | Developer | Problem Solve
+Computer Science & Engineering Student | Developer | Problem Solver
 
 
 ## 🌐 Socials:
